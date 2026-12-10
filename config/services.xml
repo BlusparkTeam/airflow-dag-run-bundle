@@ -21,6 +21,7 @@
                  handles="Bluspark\AirflowDagRunBundle\Message\DagRunChecker"/>
             <argument type="service" id="bluspark_airflow_dag_run.http_client" />
             <argument type="service" id="messenger.bus.default" />
+            <argument type="service" id="logger" on-invalid="null" />
         </service>
 
         <service id="Bluspark\AirflowDagRunBundle\Contracts\Bridge\AirflowDagBridgeInterface" alias="bluspark_airflow_dag_run.airflow_dag_bridge" />
